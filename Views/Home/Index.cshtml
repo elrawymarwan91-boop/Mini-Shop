@@ -1,0 +1,13 @@
+﻿
+@model List<Shop.Models.Product>
+
+<h1>Product List</h1>
+
+@foreach (var product in Model)
+{
+    <div>
+        <h3>@product.Name</h3>
+        <p>Price: @product.Price EGP</p>
+        <p>Category: @product.Category</p>
+    </div>
+}
